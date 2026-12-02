@@ -6,13 +6,11 @@ from operations import calculate
 # Membuat jendela aplikasi
 root = tk.Tk()
 root.title("Kalkulator Sederhana")
-root.geometry("350x480")
+root.geometry("350x600")
 root.resizable(False, False)
 root.configure(bg="#202020")
 
-# Variabel layar
-expression = ""
-
+# Layar kalkulator
 display = tk.Entry(
     root,
     font=("Arial", 25),
@@ -21,17 +19,17 @@ display = tk.Entry(
     bg="#303030",
     fg="white"
 )
-display.pack(fill="x", padx=15, pady=20, ipady=15)
+display.pack(fill="x", padx=15, pady=15, ipady=12)
 
-
+# Fungsi tombol angka dan operator
 def tekan(nilai):
     display.insert(tk.END, nilai)
 
-
+# Fungsi hapus
 def hapus():
     display.delete(0, tk.END)
 
-
+# Fungsi menghitung
 def hitung():
     try:
         teks = display.get()
@@ -51,16 +49,22 @@ def hitung():
 
         hasil = calculate(angka1, operator, angka2)
 
+        # Menyimpan riwayat
+        riwayat.insert(
+            tk.END,
+            f"{teks} = {hasil}"
+        )
+
         display.delete(0, tk.END)
         display.insert(0, str(hasil))
 
     except ZeroDivisionError as e:
         messagebox.showerror("Error", str(e))
         hapus()
+
     except (ValueError, IndexError):
         messagebox.showerror("Error", "Input tidak valid!")
         hapus()
-
 
 # Tombol kalkulator
 tombol = [
@@ -106,6 +110,40 @@ for i, baris in enumerate(tombol):
 for i in range(4):
     frame.rowconfigure(i, weight=1)
     frame.columnconfigure(i, weight=1)
+
+# Bagian riwayat perhitungan
+judul_riwayat = tk.Label(
+    root,
+    text="Riwayat Perhitungan",
+    font=("Arial", 13, "bold"),
+    bg="#202020",
+    fg="white"
+)
+judul_riwayat.pack(pady=5)
+
+riwayat = tk.Listbox(
+    root,
+    height=5,
+    font=("Arial", 11),
+    bg="#303030",
+    fg="white",
+    bd=0
+)
+riwayat.pack(fill="both", padx=15, pady=5)
+
+# Tombol hapus riwayat
+def hapus_riwayat():
+    riwayat.delete(0, tk.END)
+
+tk.Button(
+    root,
+    text="Hapus Riwayat",
+    font=("Arial", 10),
+    bg="#ff9500",
+    fg="white",
+    bd=0,
+    command=hapus_riwayat
+).pack(pady=5)
 
 # Menjalankan aplikasi
 root.mainloop()
