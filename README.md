@@ -1,9 +1,12 @@
-# Kalkulator Sederhana Python
 
-## 1. Deskripsi Program
-Kalkulator Sederhana Python merupakan program untuk melakukan operasi matematika dasar, yaitu penjumlahan, pengurangan, perkalian, dan pembagian.
+## 1. Pendahuluan
 
-Program ini dibuat menggunakan bahasa pemrograman Python dan memiliki dua versi penggunaan, yaitu melalui Terminal dan Graphical User Interface (GUI).
+Kalkulator Sederhana Python merupakan aplikasi yang dikembangkan menggunakan bahasa pemrograman Python untuk membantu pengguna melakukan perhitungan matematika dasar.
+
+Aplikasi ini menyediakan operasi penjumlahan, pengurangan, perkalian, dan pembagian. Program memiliki dua versi penggunaan, yaitu melalui Terminal dan Graphical User Interface (GUI).
+
+Tujuan pembuatan aplikasi ini adalah menerapkan konsep dasar pemrograman Python serta mengembangkan kemampuan dalam membuat aplikasi sederhana yang mudah digunakan.
+
 
 ## 2. Fitur Program
 - Penjumlahan (+)
