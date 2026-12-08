@@ -5,7 +5,7 @@ Kalkulator Sederhana Python merupakan aplikasi yang dikembangkan menggunakan bah
 
 Aplikasi ini menyediakan operasi penjumlahan, pengurangan, perkalian, dan pembagian. Program memiliki dua versi penggunaan, yaitu melalui Terminal dan Graphical User Interface (GUI).
 
-Tujuan pembuatan aplikasi ini adalah menerapkan konsep dasar pemrograman Python serta mengembangkan kemampuan dalam membuat aplikasi sederhana yang mudah digunakan.
+Tujuan pembuatan aplikasi ini adalah menerapkan konsep dasar pemrograman Python serta mengembangkan kemampuan dalam membuat aplikasi sederhana yang mudah digunakan. Pengembangan aplikasi ini juga menjadi sarana bagi anggota kelompok untuk mempelajari dasar pemrograman dan kolaborasi menggunakan GitHub.
 
 
 ## 2. Fitur Program
