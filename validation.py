@@ -17,5 +17,5 @@ def get_operator():
 
         if operator in valid_operators:
             return operator
-
-        print("Operator tidak valid. Gunakan +, -, *, atau /.")
+        else:
+            print("Operator tidak valid. Gunakan +, -, *, atau /.")

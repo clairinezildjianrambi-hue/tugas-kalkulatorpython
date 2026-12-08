@@ -12,5 +12,3 @@ def calculate(number1, operator, number2):
         return number1 / number2
     else:
         raise ValueError("Operator tidak dikenali.")
-from operations import calculate
-calculate(10, "+", 5)
