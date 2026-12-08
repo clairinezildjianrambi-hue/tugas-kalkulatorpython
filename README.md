@@ -105,3 +105,45 @@ python gui.py
 
 Pastikan Python sudah terinstal sebelum menjalankan program.
 
+
+
+## 6. Dokumentasi Teknis
+
+Program Kalkulator Sederhana Python dibuat menggunakan bahasa pemrograman Python dan terdiri dari beberapa komponen yang saling terhubung.
+
+Penjelasan komponen program:
+
+- main.py: Menjalankan kalkulator melalui Terminal.
+- gui.py: Menampilkan kalkulator dengan tampilan grafis (GUI).
+- operations.py: Menangani proses perhitungan matematika.
+- validation.py: Melakukan validasi input pengguna.
+- history.py: Mengelola riwayat perhitungan.
+
+### Alur Kerja Program
+
+1. Pengguna membuka aplikasi kalkulator.
+2. Pengguna memasukkan angka pertama.
+3. Pengguna memilih operasi matematika.
+4. Pengguna memasukkan angka kedua.
+5. Program memvalidasi input.
+6. Program melakukan perhitungan.
+7. Hasil perhitungan ditampilkan.
+8. Riwayat perhitungan disimpan.
+
+### Flowchart Program
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Menjalankan Kalkulator]
+    B --> C[Memasukkan Angka Pertama]
+    C --> D[Memilih Operasi]
+    D --> E[Memasukkan Angka Kedua]
+    E --> F[Validasi Input]
+    F --> G{Input Valid?}
+    G -->|Tidak| C
+    G -->|Ya| H[Melakukan Perhitungan]
+    H --> I[Menampilkan Hasil]
+    I --> J[Menyimpan Riwayat]
+    J --> K([Selesai])
+```
+
