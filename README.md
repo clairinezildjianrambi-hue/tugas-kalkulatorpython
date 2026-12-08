@@ -147,3 +147,22 @@ flowchart TD
     J --> K([Selesai])
 ```
 
+
+
+
+## 7. Daftar Kontributor
+
+Proyek ini dikerjakan oleh empat anggota kelompok dengan pembagian tugas sebagai berikut:
+
+| No. | Nama Anggota | NIM | Username GitHub |
+|---|---|---|---|
+| 1 | Clairine Zildjian Rambi | 260211060022 | clairinezildjianrambi-hue |
+| 2 | Theophillia Gahetto | 260211060015 | theophilliagahetto026-netizen |
+| 3 | Michella Julia Kasih Nona Lumansik | 260211060126 | michellalumansik026-sudo |
+| 4 | Dea Yemima Tombuku | 2602110600 | yemimatombuku-cloud |
+
+## 8. Penutup
+
+Melalui proyek Kalkulator Sederhana Python ini, kami mempelajari penerapan bahasa pemrograman Python dan penggunaan GitHub dalam pengembangan proyek secara berkelompok.
+
+Kami juga memperoleh pengalaman dalam menggunakan repository, branch, commit, pull request, merge, serta menyelesaikan konflik.
