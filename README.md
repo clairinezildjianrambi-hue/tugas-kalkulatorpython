@@ -169,3 +169,58 @@ Proyek ini dikerjakan oleh empat anggota kelompok dengan pembagian tugas sebagai
 Melalui proyek Kalkulator Sederhana Python ini, kami mempelajari penerapan bahasa pemrograman Python dan penggunaan GitHub dalam pengembangan proyek secara berkelompok.
 
 Kami juga memperoleh pengalaman dalam menggunakan repository, branch, commit, pull request, merge, serta menyelesaikan konflik.
+
+
+## 6. Panduan Menjalankan Program
+
+Aplikasi kalkulator ini dapat dijalankan melalui dua mode, yaitu Terminal dan GUI.
+
+### A. Menjalankan melalui Terminal
+
+1. Buka folder repository di Visual Studio Code.
+2. Buka Terminal.
+3. Ketik perintah:
+
+   python main.py
+
+4. Tekan Enter.
+5. Ikuti instruksi yang ditampilkan untuk melakukan perhitungan.
+
+### B. Menjalankan melalui GUI
+
+1. Buka Terminal di Visual Studio Code.
+2. Ketik perintah:
+
+   python gui.py
+
+3. Tekan Enter.
+4. Jendela kalkulator akan terbuka.
+5. Gunakan tombol kalkulator untuk melakukan perhitungan.
+
+## 7. Dokumentasi Teknis
+
+Program ini dikembangkan menggunakan bahasa pemrograman Python.
+
+| File | Fungsi |
+|---|---|
+| main.py | Program kalkulator berbasis Terminal |
+| gui.py | Tampilan kalkulator berbasis GUI |
+| operations.py | Operasi matematika |
+| validation.py | Validasi input pengguna |
+| history.py | Pengelolaan riwayat perhitungan |
+
+### Teknologi yang Digunakan
+
+- Python sebagai bahasa pemrograman.
+- Tkinter untuk antarmuka GUI.
+- Git dan GitHub untuk kolaborasi kelompok.
+
+### Alur Kerja Program
+
+1. Pengguna membuka aplikasi.
+2. Pengguna memasukkan angka.
+3. Pengguna memilih operasi matematika.
+4. Program memvalidasi input.
+5. Program melakukan perhitungan.
+6. Hasil ditampilkan kepada pengguna.
+7. Riwayat perhitungan disimpan atau diperbarui.
