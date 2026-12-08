@@ -55,3 +55,53 @@ Proyek ini dibuat untuk menerapkan pemrograman Python, penggunaan fungsi, pembag
 
 ## 7. Repository
 GitHub: https://github.com/clairinezildjianrambi-hue/tugas-kalkulatorpython
+
+
+
+## 3. Struktur File
+
+Repository ini memiliki beberapa file dengan fungsi masing-masing:
+
+| Nama File | Fungsi |
+|---|---|
+| main.py | Menjalankan kalkulator melalui Terminal |
+| gui.py | Menampilkan aplikasi kalkulator berbasis GUI |
+| operations.py | Mengatur operasi matematika |
+| validation.py | Memeriksa input angka dan operator |
+| history.py | Menyimpan dan menampilkan riwayat perhitungan |
+| README.md | Berisi dokumentasi program |
+
+## 4. Panduan Instalasi
+
+Sebelum menjalankan program, pastikan Python sudah terinstal di komputer.
+
+Langkah instalasi:
+
+1. Buka repository GitHub.
+2. Klik tombol Code.
+3. Pilih Download ZIP.
+4. Ekstrak file ZIP yang sudah diunduh.
+5. Buka folder proyek menggunakan Visual Studio Code.
+
+Alternatifnya, repository dapat diunduh melalui terminal menggunakan perintah:
+
+git clone https://github.com/clairinezildjianrambi-hue/tugas-kalkulatorpython.git
+
+## 5. Panduan Menjalankan Program
+
+Program memiliki dua cara penggunaan:
+
+**A. Melalui Terminal**
+
+Jalankan perintah:
+
+python main.py
+
+**B. Melalui GUI**
+
+Jalankan perintah:
+
+python gui.py
+
+Pastikan Python sudah terinstal sebelum menjalankan program.
+
