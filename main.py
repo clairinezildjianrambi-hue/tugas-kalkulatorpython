@@ -1,4 +1,4 @@
-from operations import calculat
+from operations import calculate
 from history import add_history, show_history
 from validation import get_number, get_operator
 
